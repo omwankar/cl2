@@ -22,6 +22,7 @@ import { HOW_TO_CALCULATE_LANDED_COST_IMPORTED_GOODS_BLOG_RAW } from './blog-pos
 import { PHARMACEUTICAL_FREIGHT_COMPLIANCE_BLOG_RAW } from './blog-post-pharmaceutical-freight-compliance-raw';
 import { SUPPLY_CHAIN_RESILIENCE_KPIS_BLOG_RAW } from './blog-post-supply-chain-resilience-kpis-raw';
 import { UK_EXPORT_CUSTOMS_GUIDE_BLOG_RAW } from './blog-post-uk-export-customs-guide-raw';
+import { UK_ECOMMERCE_LOGISTICS_BLOG_RAW } from './blog-post-uk-ecommerce-logistics-raw';
 import { getBlogTimestamp } from './blog-dates';
 import { filterPublishedBlogs, SCHEDULED_BLOG_PUBLISH_AT } from './blog-publish';
 
@@ -49,6 +50,38 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: '34',
+    slug: 'uk-ecommerce-logistics-fulfilment-retail-growth',
+    metaTitle: 'UK E-Commerce Logistics: Fulfilment & Retail Growth',
+    metaDescription:
+      'Discover how UK e-commerce logistics, inventory visibility and efficient fulfilment help retailers manage delivery costs, improve customer experience and support sustainable growth.',
+    title:
+      'UK E-Commerce Logistics: How Smarter Fulfilment Drives Retail Growth and Customer Retention',
+    excerpt:
+      'UK e-commerce growth depends on more than marketing. Discover how smarter fulfilment, inventory management, delivery coordination and returns operations help retailers build better customer experiences.',
+    rawText: UK_ECOMMERCE_LOGISTICS_BLOG_RAW,
+    content: [],
+    date: 'Nov 30, 2026',
+    readTime: '9 min read',
+    category: 'E-Commerce Logistics',
+    image: '/blog-uk-ecommerce-logistics-fulfilment-retail-growth.png',
+    author: {
+      name: 'Editorial Desk',
+      avatar: 'https://i.pravatar.cc/120?img=60',
+    },
+    tags: [
+      'UK E-Commerce',
+      'E-Commerce Logistics',
+      'Order Fulfilment',
+      'Inventory Management',
+      'Retail Logistics',
+      'Returns Management',
+      'Supply Chain Management',
+    ],
+    featured: true,
+  },
+
   {
     id: '33',
     slug: 'uk-export-customs-guide',
