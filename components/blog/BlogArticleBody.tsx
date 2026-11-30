@@ -169,17 +169,17 @@ export function BlogArticleBody({ blocks, faqs }: BlogArticleBodyProps) {
                 <nav
                   key={key}
                   aria-label="Table of contents"
-                  className="my-8 rounded-xl border border-slate-200 bg-[#F8FAFC] p-4 md:p-5"
+                  className="mb-8 mt-2 rounded-xl border border-slate-200 bg-[#F8FAFC] p-4 md:p-5"
                 >
-                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-slate-500 mb-3">
+                  <p className="mb-3 text-xs font-bold uppercase tracking-[0.14em] text-slate-500">
                     In this article
                   </p>
-                  <ol className="space-y-2">
+                  <ol className="list-decimal space-y-2 pl-5">
                     {block.items.map((item) => (
-                      <li key={item.id}>
+                      <li key={item.id} className="pl-1">
                         <a
                           href={`#${item.id}`}
-                          className="text-[0.95rem] font-medium text-[#0A1628] hover:text-[#FF5C00] transition-colors"
+                          className="text-[0.95rem] font-semibold text-[#0A1628] transition-colors hover:text-[#FF5C00]"
                         >
                           {item.label}
                         </a>

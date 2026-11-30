@@ -86,7 +86,8 @@ function isH2Heading(line: string): boolean {
   if (text.length > 90) return false;
   if (/^(https?:\/\/|source:)/i.test(text)) return false;
   if (/[.!?]$/.test(text)) return false;
-  if (/^[A-Za-z0-9&(),\-\/\s]+$/.test(text)) return true;
+  // Allow common blog punctuation (£, :, apostrophes) in section titles.
+  if (/^[A-Za-z0-9&(),:\-\/\s£€$%'’“”]+$/.test(text)) return true;
   return false;
 }
 
@@ -261,20 +262,16 @@ export function parseRawBlogText(rawText: string): ParsedBlog {
 
   const tocItems = blocks
     .filter((b): b is Extract<BlogBlock, { type: 'h3' }> => b.type === 'h3')
-    .map((b) => ({ id: b.id, label: b.text }));
+    .map((b) => ({
+      id: b.id,
+      label: b.text.replace(/^\d+[.)]\s*/, '').trim() || b.text,
+    }));
 
   if (tocItems.length > 0) {
-    const firstH2Index = blocks.findIndex((b) => b.type === 'h2');
-    const firstH3Index = blocks.findIndex((b) => b.type === 'h3');
-    const insertAt =
-      firstH2Index >= 0
-        ? firstH2Index + 1
-        : firstH3Index >= 0
-          ? firstH3Index
-          : -1;
-    if (insertAt >= 0) {
-      blocks.splice(insertAt, 0, { type: 'toc', items: tocItems });
-    }
+    // Always pin TOC near the top of the article (after the standfirst intro).
+    const standfirstIndex = blocks.findIndex((b) => b.type === 'standfirst');
+    const insertAt = standfirstIndex >= 0 ? standfirstIndex + 1 : 0;
+    blocks.splice(insertAt, 0, { type: 'toc', items: tocItems });
   }
 
   const faqs = parseFaqs(faqLines);

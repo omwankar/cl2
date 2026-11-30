@@ -13,7 +13,7 @@ The UK e-commerce market: Growth brings operational pressure
 
 Online retail continues to represent a significant part of UK consumer spending.
 
-According to the Office for National Statistics (ONS), online sales accounted for 29.2% of total retail sales in Great Britain in October 2026. Online spending was also 9.7% higher than in October 2025.
+According to the [Office for National Statistics (ONS)](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026), online sales accounted for 29.2% of total retail sales in Great Britain in October 2026. Online spending was also 9.7% higher than in October 2025.
 
 This reflects the continuing importance of digital retail and the operational demands placed on businesses selling through online channels.
 
@@ -21,7 +21,7 @@ However, more online transactions also mean more orders to manage, inventory to 
 
 For growing retailers, the challenge is no longer simply generating demand. It is ensuring that their logistics operations can support that demand without compromising cost, accuracy or service quality.
 
-Source: ONS – Retail Sales, October 2026.
+Source: [ONS – Retail Sales, October 2026](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/october2026).
 
 The £36 billion delivery challenge facing UK retailers
 
@@ -29,7 +29,7 @@ Consider a customer who reaches checkout but discovers that the delivery option 
 
 The customer abandons the basket and looks elsewhere.
 
-This is not an isolated problem. The Retail Economics and GFS UK Delivery Benchmark 2026 estimated that £36 billion worth of non-food online baskets were abandoned in 2025 because of delivery-related friction.
+This is not an isolated problem. The [Retail Economics and GFS UK Delivery Benchmark 2026](https://www.retaileconomics.co.uk/retail-insights/thought-leadership-reports/uk-delivery-benchmark-2026-gfs) estimated that £36 billion worth of non-food online baskets were abandoned in 2025 because of delivery-related friction.
 
 The research, which included a survey of 2,000 UK shoppers and mystery shopping across 100 retailers, also found:
 
@@ -41,7 +41,7 @@ These findings demonstrate that delivery is not simply the final stage of an onl
 
 For retailers, the opportunity is to make delivery choices clear, convenient and commercially sustainable.
 
-Source: Retail Economics and GFS – UK Delivery Benchmark 2026.
+Source: [Retail Economics and GFS – UK Delivery Benchmark 2026](https://www.retaileconomics.co.uk/retail-insights/thought-leadership-reports/uk-delivery-benchmark-2026-gfs).
 
 What happens after the customer clicks Buy Now?
 
@@ -87,11 +87,11 @@ Offering appropriate standard, express and tracked delivery options can help bus
 
 The customer journey does not end when a parcel arrives.
 
-Returns influence customer confidence, inventory availability and operational costs. In fact, Whistl's 2026 Ecommerce Consumer Trends research identified a clear returns policy as the most influential delivery-related factor for 57% of surveyed UK shoppers.
+Returns influence customer confidence, inventory availability and operational costs. In fact, [Whistl's 2026 Ecommerce Consumer Trends](https://www.whistl.co.uk/research/ecommerce-2026-reveals-uk-online-shopping-behaviours) research identified a clear returns policy as the most influential delivery-related factor for 57% of surveyed UK shoppers.
 
 Retailers therefore need processes for return authorisation, collection or drop-off, inspection, inventory updates and refund coordination.
 
-Source: Whistl – 2026 Ecommerce Consumer Trends.
+Source: [Whistl – 2026 Ecommerce Consumer Trends](https://www.whistl.co.uk/research/ecommerce-2026-reveals-uk-online-shopping-behaviours).
 
 Measuring e-commerce fulfilment performance
 
@@ -124,7 +124,7 @@ Our [E-Commerce Logistics](/services/ecommerce-logistics) solutions are designed
 
 For businesses managing growing online order volumes, having coordinated logistics processes can support better operational control and a more consistent customer experience.
 
-Explore Clarusto's [e-commerce logistics services](/services/ecommerce-logistics) or [contact our team](/contact) to discuss your logistics requirements.
+Explore Clarusto's [e-commerce logistics services](/services/ecommerce-logistics), browse [all Clarusto services](/services), or [contact our team](/contact) to discuss your logistics requirements.
 
 The next sale starts with the last delivery
 
@@ -139,4 +139,35 @@ For UK e-commerce businesses looking to grow sustainably, logistics should not b
 Marketing wins customers. Logistics keeps them.
 
 Clarusto Logistics – Connecting Continents, Delivering Excellence.
+
+FAQs:
+1. What is e-commerce logistics and why does it matter for UK retailers?
+E-commerce logistics covers the processes that move an online order from purchase to delivery and, where needed, through returns. It includes inventory visibility, order processing, picking and packing, carrier selection and reverse logistics. For UK retailers, reliable fulfilment protects conversion, customer trust and repeat purchase as online sales grow.
+
+2. How big is the UK online retail market in 2026?
+According to the Office for National Statistics, online sales accounted for 29.2% of total retail sales in Great Britain in October 2026, with online spending 9.7% higher than in October 2025. That growth increases pressure on inventory, warehouse operations and delivery networks.
+
+3. Why do UK shoppers abandon online baskets because of delivery?
+The Retail Economics and GFS UK Delivery Benchmark 2026 estimated that £36 billion worth of non-food online baskets were abandoned in 2025 due to delivery-related friction. Shoppers abandon or switch retailers when delivery options feel too expensive, inconvenient or limited compared with their expectations.
+
+4. Do high-value shoppers care more about delivery choice or delivery cost?
+Research cited in the Delivery Benchmark found that 61% of high-value shoppers prioritised delivery choice over delivery cost. High-value shoppers also expected around five delivery options, while many retailers offered closer to 2.5 on average.
+
+5. What processes should a connected e-commerce fulfilment operation include?
+A connected operation typically covers inventory management and stock visibility, integrated order processing across channels, accurate picking, packing and dispatch, delivery coordination and carrier selection, and returns or reverse logistics. Each stage needs to stay aligned so demand spikes do not create fulfilment failures.
+
+6. Why is inventory accuracy so important for online retailers?
+Without reliable stock visibility, retailers risk overselling, cancelling orders and disappointing customers. Inventory systems should connect warehouse activity with storefronts and marketplaces so availability, location and replenishment needs remain clear as order volumes rise.
+
+7. How should retailers choose delivery carriers for e-commerce orders?
+The cheapest option is not always the best fit. Retailers should weigh destination, parcel size, delivery commitments, service availability and cost. Offering a sensible mix of standard, express and tracked options helps meet different customer needs without unnecessarily raising fulfilment spend.
+
+8. How important are returns in UK e-commerce logistics?
+Returns strongly influence trust, inventory availability and operating cost. Whistl's 2026 Ecommerce Consumer Trends research found that a clear returns policy was the most influential delivery-related factor for 57% of surveyed UK shoppers. Retailers need clear processes for authorisation, collection or drop-off, inspection, stock updates and refunds.
+
+9. Which fulfilment KPIs should UK e-commerce businesses track?
+Useful indicators include inventory accuracy, order picking accuracy, on-time dispatch, cost per order, order cycle time, returns rate and return processing time. Tracking these metrics helps reveal delays, errors and avoidable cost before they damage the customer experience.
+
+10. How can Clarusto Logistics support UK e-commerce fulfilment?
+Clarusto approaches e-commerce logistics as a connected supply chain operation covering inventory visibility, fulfilment precision, platform integration, carrier allocation and performance analytics. Businesses can explore Clarusto's e-commerce logistics services or contact the team to discuss growing online order volumes.
 `;
