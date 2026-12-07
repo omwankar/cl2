@@ -24,6 +24,7 @@ import { SUPPLY_CHAIN_RESILIENCE_KPIS_BLOG_RAW } from './blog-post-supply-chain-
 import { UK_EXPORT_CUSTOMS_GUIDE_BLOG_RAW } from './blog-post-uk-export-customs-guide-raw';
 import { UK_ECOMMERCE_LOGISTICS_BLOG_RAW } from './blog-post-uk-ecommerce-logistics-raw';
 import { UK_LOGISTICS_INDUSTRY_CHALLENGES_BLOG_RAW } from './blog-post-uk-logistics-industry-challenges-raw';
+import { UK_FREIGHT_COSTS_BLOG_RAW } from './blog-post-uk-freight-costs-raw';
 import { getBlogTimestamp } from './blog-dates';
 import { filterPublishedBlogs, SCHEDULED_BLOG_PUBLISH_AT } from './blog-publish';
 
@@ -51,6 +52,38 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: '36',
+    slug: 'uk-freight-costs-how-to-control-them',
+    metaTitle: 'UK Freight Costs: Why They’re Rising & How to Reduce Them',
+    metaDescription:
+      'Discover what drives UK freight costs, from fuel and transport capacity to shipping rates and customs. Learn practical ways to control logistics expenditure.',
+    title: 'Why UK Freight Costs Are Rising and How Businesses Can Control Them',
+    excerpt:
+      'UK freight costs are influenced by fuel prices, transport capacity, international shipping rates, customs procedures and shipment planning. Discover the key cost drivers and practical ways businesses can control freight expenditure without compromising delivery reliability.',
+    rawText: UK_FREIGHT_COSTS_BLOG_RAW,
+    content: [],
+    date: 'Dec 07, 2026',
+    readTime: '9 min read',
+    category: 'UK Trade & Logistics',
+    image: '/blog-uk-freight-costs-how-to-control-them.jpg',
+    author: {
+      name: 'Editorial Desk',
+      avatar: 'https://i.pravatar.cc/120?img=60',
+    },
+    tags: [
+      'UK Freight Costs',
+      'Freight Costs UK',
+      'Road Freight Costs',
+      'International Shipping Costs',
+      'Freight Forwarding',
+      'Reduce Logistics Costs',
+      'Customs Clearance',
+      'Supply Chain Management',
+    ],
+    featured: true,
+  },
+
   {
     id: '35',
     slug: 'uk-logistics-industry-challenges',
