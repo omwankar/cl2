@@ -23,6 +23,7 @@ import { PHARMACEUTICAL_FREIGHT_COMPLIANCE_BLOG_RAW } from './blog-post-pharmace
 import { SUPPLY_CHAIN_RESILIENCE_KPIS_BLOG_RAW } from './blog-post-supply-chain-resilience-kpis-raw';
 import { UK_EXPORT_CUSTOMS_GUIDE_BLOG_RAW } from './blog-post-uk-export-customs-guide-raw';
 import { UK_ECOMMERCE_LOGISTICS_BLOG_RAW } from './blog-post-uk-ecommerce-logistics-raw';
+import { UK_LOGISTICS_INDUSTRY_CHALLENGES_BLOG_RAW } from './blog-post-uk-logistics-industry-challenges-raw';
 import { getBlogTimestamp } from './blog-dates';
 import { filterPublishedBlogs, SCHEDULED_BLOG_PUBLISH_AT } from './blog-publish';
 
@@ -50,6 +51,39 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: '35',
+    slug: 'uk-logistics-industry-challenges',
+    metaTitle: 'UK Logistics Industry: 7 Challenges Reshaping Supply Chains',
+    metaDescription:
+      'Discover seven challenges shaping UK logistics, from freight costs and shipping disruption to customs compliance, sustainability and supply chain visibility.',
+    title:
+      'The UK Logistics Industry: 7 Challenges Reshaping Freight, Transport and Supply Chains',
+    excerpt:
+      'The UK logistics industry is facing pressure from rising costs, global disruption, customs requirements and changing customer expectations. Explore seven challenges shaping freight and supply chains—and the practical steps businesses can take to improve resilience, visibility and control.',
+    rawText: UK_LOGISTICS_INDUSTRY_CHALLENGES_BLOG_RAW,
+    content: [],
+    date: 'Dec 07, 2026',
+    readTime: '8 min read',
+    category: 'UK Trade & Logistics',
+    image: '/blog-uk-logistics-industry-challenges.jpg',
+    author: {
+      name: 'Editorial Desk',
+      avatar: 'https://i.pravatar.cc/120?img=60',
+    },
+    tags: [
+      'UK Logistics Industry',
+      'UK Freight Costs',
+      'Supply Chain Resilience',
+      'International Freight Forwarding',
+      'UK Customs Clearance',
+      'Logistics Challenges',
+      'Freight Forwarding',
+      'Supply Chain Management',
+    ],
+    featured: true,
+  },
+
   {
     id: '34',
     slug: 'uk-ecommerce-logistics-fulfilment-retail-growth',
