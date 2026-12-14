@@ -25,6 +25,8 @@ import { UK_EXPORT_CUSTOMS_GUIDE_BLOG_RAW } from './blog-post-uk-export-customs-
 import { UK_ECOMMERCE_LOGISTICS_BLOG_RAW } from './blog-post-uk-ecommerce-logistics-raw';
 import { UK_LOGISTICS_INDUSTRY_CHALLENGES_BLOG_RAW } from './blog-post-uk-logistics-industry-challenges-raw';
 import { UK_FREIGHT_COSTS_BLOG_RAW } from './blog-post-uk-freight-costs-raw';
+import { UK_LOGISTICS_OUTLOOK_2027_BLOG_RAW } from './blog-post-uk-logistics-outlook-2027-raw';
+import { UK_CBAM_2027_BLOG_RAW } from './blog-post-uk-cbam-2027-raw';
 import { getBlogTimestamp } from './blog-dates';
 import { filterPublishedBlogs, SCHEDULED_BLOG_PUBLISH_AT } from './blog-publish';
 
@@ -52,6 +54,73 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: '38',
+    slug: 'uk-logistics-outlook-2027',
+    metaTitle: 'UK Logistics Outlook 2027: Growth, Costs & Forecasts',
+    metaDescription:
+      'Explore the UK logistics outlook for 2027, global growth forecasts, freight costs, economic challenges and strategies for building resilient supply chains.',
+    title:
+      'UK Logistics Outlook 2027: Why Global Growth May Not Translate into UK Growth',
+    excerpt:
+      'Global logistics output is forecast to grow by 3.6% in 2027, compared with just 0.2% in the UK. Discover what this growth gap could mean for freight costs, international trade and British businesses.',
+    rawText: UK_LOGISTICS_OUTLOOK_2027_BLOG_RAW,
+    content: [],
+    date: 'Dec 28, 2026',
+    readTime: '8 min read',
+    category: 'Industry Insights',
+    image: '/blog-uk-logistics-outlook-2027.jpg',
+    author: {
+      name: 'Editorial Desk',
+      avatar: 'https://i.pravatar.cc/120?img=60',
+    },
+    tags: [
+      'UK Logistics 2027',
+      'Global Logistics',
+      'Freight Forwarding',
+      'UK Freight Market',
+      'Supply Chain Resilience',
+      'International Trade',
+      'Logistics Forecast',
+      'Transport Industry',
+    ],
+    featured: true,
+    publishAt: '2026-12-28T12:00:00.000Z',
+  },
+
+  {
+    id: '37',
+    slug: 'uk-cbam-2027-carbon-tax-importers-guide',
+    metaTitle: 'UK CBAM 2027: Carbon Tax Guide for UK Importers',
+    metaDescription:
+      'UK CBAM starts on 1 January 2027. Learn about affected imports, the £50,000 registration threshold, carbon tax calculations and compliance requirements.',
+    title: 'UK CBAM 2027: What Importers Need to Know About the New Carbon Tax',
+    excerpt:
+      "The UK's Carbon Border Adjustment Mechanism introduces new tax obligations for carbon-intensive imports from January 2027. Discover affected products, registration thresholds, carbon tax calculations and practical steps to prepare your supply chain.",
+    rawText: UK_CBAM_2027_BLOG_RAW,
+    content: [],
+    date: 'Dec 16, 2026',
+    readTime: '10 min read',
+    category: 'Import & Export Guides',
+    image: '/blog-uk-cbam-2027-carbon-tax-importers-guide.jpg',
+    author: {
+      name: 'Editorial Desk',
+      avatar: 'https://i.pravatar.cc/120?img=60',
+    },
+    tags: [
+      'UK CBAM 2027',
+      'Carbon Tax',
+      'UK Customs Clearance',
+      'Import Compliance',
+      'Freight Forwarding',
+      'Sustainable Logistics',
+      'International Trade',
+      'Supply Chain Management',
+    ],
+    featured: true,
+    publishAt: '2026-12-16T12:00:00.000Z',
+  },
+
   {
     id: '36',
     slug: 'uk-freight-costs-how-to-control-them',
