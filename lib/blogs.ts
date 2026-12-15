@@ -66,7 +66,7 @@ export const BLOG_POSTS: BlogPost[] = [
       'Global logistics output is forecast to grow by 3.6% in 2027, compared with just 0.2% in the UK. Discover what this growth gap could mean for freight costs, international trade and British businesses.',
     rawText: UK_LOGISTICS_OUTLOOK_2027_BLOG_RAW,
     content: [],
-    date: 'Dec 28, 2026',
+    date: 'Dec 15, 2026',
     readTime: '8 min read',
     category: 'Industry Insights',
     image: '/blog-uk-logistics-outlook-2027.jpg',
@@ -85,7 +85,6 @@ export const BLOG_POSTS: BlogPost[] = [
       'Transport Industry',
     ],
     featured: true,
-    publishAt: '2026-12-28T12:00:00.000Z',
   },
 
   {
@@ -99,7 +98,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "The UK's Carbon Border Adjustment Mechanism introduces new tax obligations for carbon-intensive imports from January 2027. Discover affected products, registration thresholds, carbon tax calculations and practical steps to prepare your supply chain.",
     rawText: UK_CBAM_2027_BLOG_RAW,
     content: [],
-    date: 'Dec 16, 2026',
+    date: 'Dec 15, 2026',
     readTime: '10 min read',
     category: 'Import & Export Guides',
     image: '/blog-uk-cbam-2027-carbon-tax-importers-guide.jpg',
@@ -118,7 +117,6 @@ export const BLOG_POSTS: BlogPost[] = [
       'Supply Chain Management',
     ],
     featured: true,
-    publishAt: '2026-12-16T12:00:00.000Z',
   },
 
   {
