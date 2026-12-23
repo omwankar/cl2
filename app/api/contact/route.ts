@@ -29,7 +29,7 @@ function escapeHtml(value: string): string {
 }
 
 function getMailConfig() {
-  const user = process.env.SMTP_USER?.trim();
+  const user = process.env.SMTP_USER?.trim() || PRIMARY_CONTACT_EMAIL;
   const pass = process.env.SMTP_PASS;
   if (!user || !pass) return null;
   return {
