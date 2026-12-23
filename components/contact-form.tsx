@@ -22,7 +22,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { SERVICES } from '@/lib/constants';
+import { PRIMARY_CONTACT_EMAIL, PRIMARY_CONTACT_EMAIL_HREF, SERVICES } from '@/lib/constants';
 import { trackMetaLead } from '@/lib/meta-pixel';
 
 const contactFormSchema = z.object({
@@ -40,6 +40,8 @@ type ContactFormValues = z.infer<typeof contactFormSchema>;
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
+  const [errorMessage, setErrorMessage] = useState('');
+  const [honeypot, setHoneypot] = useState('');
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -56,10 +58,19 @@ export function ContactForm() {
 
   async function onSubmit(values: ContactFormValues) {
     setIsSubmitting(true);
+    setSubmitStatus('idle');
     try {
-      // Simulate API call
-      await new Promise((resolve) => setTimeout(resolve, 1000));
-      console.log('Form submitted:', values);
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...values, website: honeypot }),
+      });
+      const result = (await res.json().catch(() => null)) as
+        | { ok: boolean; message?: string }
+        | null;
+      if (!res.ok || !result?.ok) {
+        throw new Error(result?.message || 'Request failed');
+      }
       trackMetaLead({
         content_name: 'Contact inquiry',
         content_category: values.serviceType || 'general',
@@ -70,6 +81,7 @@ export function ContactForm() {
       setTimeout(() => setSubmitStatus('idle'), 5000);
     } catch (error) {
       console.error('Error submitting form:', error);
+      setErrorMessage(error instanceof Error ? error.message : '');
       setSubmitStatus('error');
     } finally {
       setIsSubmitting(false);
@@ -89,13 +101,29 @@ export function ContactForm() {
       {submitStatus === 'error' && (
         <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-lg">
           <p className="text-red-800 font-medium">
-            Something went wrong. Please try again.
+            {errorMessage || 'Something went wrong.'} You can also email us at{' '}
+            <a href={PRIMARY_CONTACT_EMAIL_HREF} className="underline">
+              {PRIMARY_CONTACT_EMAIL}
+            </a>
+            .
           </p>
         </div>
       )}
 
       <Form {...form}>
         <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+          <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+            <label>
+              Website
+              <input
+                type="text"
+                tabIndex={-1}
+                autoComplete="off"
+                value={honeypot}
+                onChange={(e) => setHoneypot(e.target.value)}
+              />
+            </label>
+          </div>
           {/* Name Fields */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <FormField
