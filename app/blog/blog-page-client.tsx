@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import type { BlogPost } from '@/lib/blogs';
 import { ResponsiveBlogImage } from '@/components/blog/ResponsiveBlogImage';
+import { BlogCta } from '@/components/blog/BlogCta';
 
 type BlogPageClientProps = {
   displayFontClass: string;
@@ -588,6 +589,12 @@ export function BlogPageClient({
        
 
           </aside>
+        </div>
+      </section>
+
+      <section className="pb-16">
+        <div className="app-container">
+          <BlogCta variant="listing" />
         </div>
       </section>
 

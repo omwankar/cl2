@@ -17,6 +17,7 @@ import {
   parseRawBlogText,
 } from '@/lib/blog-parser';
 import { BlogArticleBody } from '@/components/blog/BlogArticleBody';
+import { BlogCta } from '@/components/blog/BlogCta';
 
 export const dynamic = 'force-dynamic';
 
@@ -189,6 +190,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <div className="app-container max-w-6xl grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_300px] gap-10">
             <BlogArticleBody blocks={parsed.blocks} faqs={parsed.faqs} />
             <BlogSidebar post={post} relatedPosts={relatedPosts} />
+          </div>
+        </section>
+        <section className="pb-16 md:pb-20">
+          <div className="app-container max-w-6xl">
+            <BlogCta variant="article" />
           </div>
         </section>
       </article>

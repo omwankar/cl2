@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowRight, BookOpen } from 'lucide-react';
+import { ArrowRight, BookOpen, MessageCircle } from 'lucide-react';
 import type { BlogPost } from '@/lib/blogs';
 import { ResponsiveBlogImage } from '@/components/blog/ResponsiveBlogImage';
 
@@ -36,6 +36,24 @@ export function BlogSidebar({ post, relatedPosts }: BlogSidebarProps) {
             </Link>
           ))}
         </div>
+      </div>
+
+      <div className="rounded-2xl bg-[#0A1628] p-5 text-white">
+        <MessageCircle className="w-5 h-5 text-[#FF5C00]" />
+        <p className="mt-3 text-xs uppercase tracking-[0.14em] text-white/60">
+          Talk to us
+        </p>
+        <h4 className="mt-2 text-xl font-bold">Questions about your cargo?</h4>
+        <p className="mt-2 text-sm text-white/70">
+          Our logistics team replies within 2 business hours.
+        </p>
+        <Link
+          href="/contact"
+          className="mt-5 inline-flex h-10 items-center justify-center gap-2 rounded-full bg-[#FF5C00] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#ff7424]"
+        >
+          Let&apos;s Talk
+          <ArrowRight className="w-4 h-4" />
+        </Link>
       </div>
 
       <div className="rounded-2xl bg-[#FF5C00] p-5 text-white">
