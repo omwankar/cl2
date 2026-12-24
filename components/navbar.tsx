@@ -34,12 +34,12 @@ const primaryNav: NavItem[] = [
   },
   { name: 'Projects', href: '/projects' },
   { name: 'Blog', href: '/blog' },
+  { name: 'Contact', href: '/contact' },
 ];
 
 const moreNav: NavItem[] = [
   { name: 'Press Releases', href: '/press-releases' },
   { name: 'FAQ', href: '/faq' },
-  { name: 'Contact', href: '/contact' },
 ];
 
 const mobileNav: NavItem[] = [...primaryNav, ...moreNav];
