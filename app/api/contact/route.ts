@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import * as z from 'zod';
 import { PRIMARY_CONTACT_EMAIL, SERVICES } from '@/lib/constants';
+import { getEmailJsConfig, sendEmailJsMail } from '@/lib/emailjs-mail';
 import { getGraphConfig, sendGraphMail } from '@/lib/graph-mail';
 import { checkRateLimit, getClientIp } from '@/lib/tracking/rate-limit';
 
@@ -58,15 +59,17 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  const config = getGraphConfig(PRIMARY_CONTACT_EMAIL);
-  if (!config) {
-    console.error('[contact] MS_GRAPH_TENANT_ID / MS_GRAPH_CLIENT_ID / MS_GRAPH_CLIENT_SECRET not configured');
+  const emailJsConfig = getEmailJsConfig();
+  const graphConfig = emailJsConfig ? null : getGraphConfig(PRIMARY_CONTACT_EMAIL);
+  if (!emailJsConfig && !graphConfig) {
+    console.error('[contact] No mail provider configured (EMAILJS_* or MS_GRAPH_*)');
     return NextResponse.json(
       { ok: false, message: 'Email is not configured on the server.' },
       { status: 500 }
     );
   }
 
+  const toEmail = process.env.CONTACT_TO_EMAIL?.trim() || PRIMARY_CONTACT_EMAIL;
   const serviceName =
     SERVICES.find((s) => s.id === data.serviceType)?.name ?? data.serviceType;
   const fullName = `${data.firstName} ${data.lastName}`;
@@ -94,14 +97,27 @@ export async function POST(request: Request) {
   `;
 
   try {
-    await sendGraphMail(config, {
-      to: process.env.CONTACT_TO_EMAIL?.trim() || PRIMARY_CONTACT_EMAIL,
-      replyTo: { name: fullName, address: data.email },
-      subject: `Website inquiry: ${serviceName} — ${fullName}`,
-      html,
-    });
+    if (emailJsConfig) {
+      await sendEmailJsMail(emailJsConfig, {
+        to_email: toEmail,
+        name: fullName,
+        email: data.email,
+        reply_to: data.email,
+        phone: data.phone,
+        company: data.company || '—',
+        service: serviceName,
+        message: data.message,
+      });
+    } else if (graphConfig) {
+      await sendGraphMail(graphConfig, {
+        to: toEmail,
+        replyTo: { name: fullName, address: data.email },
+        subject: `Website inquiry: ${serviceName} — ${fullName}`,
+        html,
+      });
+    }
   } catch (error) {
-    console.error('[contact] Graph sendMail failed', error);
+    console.error('[contact] send failed', error);
     return NextResponse.json(
       { ok: false, message: 'We could not send your inquiry. Please email us directly.' },
       { status: 502 }
