@@ -41,7 +41,7 @@ export function ServiceDetailView({ page }: { page: ServiceDetailPage }) {
             href="/contact"
             className="sd-heading mt-10 inline-flex min-h-12 w-fit cursor-pointer touch-manipulation items-center justify-center rounded-sm bg-[#f5a623] px-6 py-3 text-base tracking-wide text-[#0a0a0a] transition-opacity hover:opacity-90 active:opacity-100 md:px-8 md:text-lg"
           >
-            Get a Quote
+            Talk to Our Team
           </Link>
         </div>
       </section>

@@ -87,7 +87,7 @@ export default function FaqPage() {
         title="Freight & Logistics FAQs"
         subtitle="Clarusto Help Desk"
         description="Clear answers for freight forwarding, customs clearance, transit times, shipment visibility, and logistics support."
-        ctaText="Ask for a Quote"
+        ctaText="Ask Our Experts"
         ctaHref="/contact"
         backgroundImage="/services-hero.jpg"
         variant="compact"

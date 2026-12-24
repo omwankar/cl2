@@ -29,7 +29,7 @@ export default function ServicesPage() {
         title="Our Services"
         subtitle="Complete Logistics Solutions"
         description="From air freight to warehousing, we offer comprehensive logistics services tailored to your needs"
-        ctaText="Get a Quote"
+        ctaText="Talk to a Specialist"
         ctaHref="/contact"
         backgroundImage="/services-hero.jpg"
         variant="compact"

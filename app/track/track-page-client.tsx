@@ -493,7 +493,7 @@ export function TrackPageClient() {
                     asChild
                     className="w-full bg-amber-400 text-[#0F1923] hover:bg-amber-500 sm:w-auto"
                   >
-                    <Link href="/contact">Book a Quote</Link>
+                    <Link href="/contact">Plan My Shipment</Link>
                   </Button>
                 </div>
               </div>
@@ -540,7 +540,7 @@ export function TrackPageClient() {
                     Retry
                   </Button>
                   <Button asChild variant="outline">
-                    <Link href="/contact">Book a Quote</Link>
+                    <Link href="/contact">Talk to Us</Link>
                   </Button>
                 </div>
               </div>
@@ -596,7 +596,7 @@ export function TrackPageClient() {
                   asChild
                   className="shrink-0 bg-amber-400 text-[#0F1923] hover:bg-amber-500"
                 >
-                  <Link href="/contact">Book a Quote</Link>
+                  <Link href="/contact">Let&apos;s Move It</Link>
                 </Button>
               </div>
             </div>

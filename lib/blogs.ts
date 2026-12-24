@@ -947,7 +947,7 @@ Human-centric service: When a storm hits or a border closes, you do not want a c
 Conclusion: Your gateway to the world:
 Freight forwarding in 2026 is no longer a "back-office" function; it is a competitive advantage. The ability to move goods faster, greener, and with fewer legal hurdles is what separates market leaders from those who struggle.
 
-Is your supply chain ready for the rest of 2026? [Get a quote](/contact) from Clarusto Logistics for a bespoke logistics audit and see how we can turn your shipping challenges into your greatest strength.
+Is your supply chain ready for the rest of 2026? [Talk to Clarusto Logistics](/contact) about a bespoke logistics audit and see how we can turn your shipping challenges into your greatest strength.
 
 Sources and compliance references:
 HMRC Technical Specifications for the UK Single Trade Window.

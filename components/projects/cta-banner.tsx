@@ -46,7 +46,7 @@ export function CtaBanner() {
               href="/contact"
               className="inline-flex items-center gap-2 rounded-sm bg-[#F5B800] px-8 py-3.5 text-sm font-bold uppercase tracking-wide text-[#0A0F1C] shadow-[0_12px_40px_rgba(245,184,0,0.25)] transition-all hover:bg-[#FFD040] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5B800] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0F1C]"
             >
-              Get a Quote
+              Let&apos;s Talk Projects
               <ArrowRight className="h-4 w-4" aria-hidden />
             </Link>
             <Link

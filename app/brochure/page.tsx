@@ -67,7 +67,7 @@ export default function BrochurePage() {
                 href="/contact"
                 className="inline-flex items-center gap-2 rounded-sm border border-white/20 bg-white/5 px-7 py-3.5 text-sm font-semibold uppercase tracking-wide text-white transition-colors hover:border-[#F5B800]/50 hover:text-[#F5B800]"
               >
-                Get a Quote
+                Speak to an Expert
                 <ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
             </div>

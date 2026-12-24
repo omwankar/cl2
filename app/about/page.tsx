@@ -41,7 +41,7 @@ export default function AboutPage() {
         title="About Clarusto Logistics"
         subtitle="Est. 1992 · Trusted Worldwide"
         description="From a joint venture in Eastern Province to a globally recognised freight leader - over 30 years of moving cargo, building trust, and delivering reliability across 5 continents."
-        ctaText="Get a Quote"
+        ctaText="Let's Talk Logistics"
         ctaHref="/contact"
         backgroundImage="/about-hero.jpg"
         variant="compact"

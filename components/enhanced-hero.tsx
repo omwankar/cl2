@@ -68,7 +68,7 @@ export function EnhancedHero() {
           </p>
           <div className="flex flex-wrap gap-4 animate-slide-up delay-300">
             <Button asChild size="lg" className="bg-amber-400 hover:bg-amber-500 text-[#0F1923] text-base px-8 shadow-lg">
-              <Link href="/contact">Get a Quote</Link>
+              <Link href="/contact">Talk to Our Team</Link>
             </Button>
             <Button
               asChild

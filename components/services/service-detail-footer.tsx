@@ -65,7 +65,7 @@ export function ServiceDetailFooter() {
           <div>
             <p className="sd-heading text-sm tracking-widest text-[#f5a623]">Get started</p>
             <p className="mt-4 text-sm leading-relaxed">
-              Request a quote for lane analysis, lead times, and integrated handling.
+              Talk to us about lane analysis, lead times, and integrated handling.
             </p>
             <Link
               href="/contact"

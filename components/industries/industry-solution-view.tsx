@@ -78,7 +78,7 @@ function CaseStudyView({ page }: { page: IndustrySolutionPage }) {
               href="/contact"
               className="inline-flex min-h-12 items-center justify-center rounded-sm bg-[#f5a623] px-6 py-3 text-base font-semibold tracking-wide text-[#0a0a0a] transition-opacity hover:opacity-90 md:px-8"
             >
-              Get a Quote
+              Discuss Your Project
             </Link>
             <Link
               href="/projects"
@@ -165,7 +165,7 @@ function CaseStudyView({ page }: { page: IndustrySolutionPage }) {
             href="/contact"
             className="mt-10 inline-flex items-center gap-2 rounded-sm bg-[#f5a623] px-8 py-4 text-base font-bold tracking-wide text-[#0a0a0a] transition-opacity hover:opacity-90"
           >
-            Get a Quote
+            Start the Conversation
             <ArrowRight className="h-5 w-5" aria-hidden />
           </Link>
         </div>
@@ -215,7 +215,7 @@ function ServiceView({ page }: { page: IndustrySolutionPage }) {
               href="/contact"
               className="inline-flex min-h-12 items-center justify-center rounded-sm bg-[#f5a623] px-6 py-3 text-base font-semibold tracking-wide text-[#0a0a0a] transition-opacity hover:opacity-90 md:px-8"
             >
-              Get a Quote
+              Talk to a Specialist
             </Link>
             <Link
               href="/contact"
@@ -485,7 +485,7 @@ function ServiceView({ page }: { page: IndustrySolutionPage }) {
             href="/contact"
             className="mt-10 inline-flex items-center gap-2 rounded-sm bg-[#f5a623] px-8 py-4 text-base font-bold tracking-wide text-[#0a0a0a] transition-opacity hover:opacity-90"
           >
-            Get a Quote
+            Let&apos;s Plan Your Shipment
             <ArrowRight className="h-5 w-5" aria-hidden />
           </Link>
         </div>
