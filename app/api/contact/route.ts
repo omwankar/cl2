@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
 import * as z from 'zod';
 import { PRIMARY_CONTACT_EMAIL, SERVICES } from '@/lib/constants';
+import { getGraphConfig, sendGraphMail } from '@/lib/graph-mail';
 import { checkRateLimit, getClientIp } from '@/lib/tracking/rate-limit';
 
 export const dynamic = 'force-dynamic';
@@ -26,19 +26,6 @@ function escapeHtml(value: string): string {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
-}
-
-function getMailConfig() {
-  const user = process.env.SMTP_USER?.trim() || PRIMARY_CONTACT_EMAIL;
-  const pass = process.env.SMTP_PASS;
-  if (!user || !pass) return null;
-  return {
-    host: process.env.SMTP_HOST?.trim() || 'smtp.office365.com',
-    port: Number(process.env.SMTP_PORT) || 587,
-    user,
-    pass,
-    to: process.env.CONTACT_TO_EMAIL?.trim() || PRIMARY_CONTACT_EMAIL,
-  };
 }
 
 export async function POST(request: Request) {
@@ -71,9 +58,9 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true });
   }
 
-  const config = getMailConfig();
+  const config = getGraphConfig(PRIMARY_CONTACT_EMAIL);
   if (!config) {
-    console.error('[contact] SMTP_USER / SMTP_PASS not configured');
+    console.error('[contact] MS_GRAPH_TENANT_ID / MS_GRAPH_CLIENT_ID / MS_GRAPH_CLIENT_SECRET not configured');
     return NextResponse.json(
       { ok: false, message: 'Email is not configured on the server.' },
       { status: 500 }
@@ -92,13 +79,6 @@ export async function POST(request: Request) {
     ['Service', serviceName],
   ];
 
-  const text = [
-    ...rows.map(([k, v]) => `${k}: ${v}`),
-    '',
-    'Message:',
-    data.message,
-  ].join('\n');
-
   const html = `
     <h2 style="font-family:Arial,sans-serif">New website inquiry</h2>
     <table style="font-family:Arial,sans-serif;border-collapse:collapse">
@@ -113,25 +93,15 @@ export async function POST(request: Request) {
     <p style="font-family:Arial,sans-serif;white-space:pre-wrap">${escapeHtml(data.message)}</p>
   `;
 
-  const transporter = nodemailer.createTransport({
-    host: config.host,
-    port: config.port,
-    secure: config.port === 465,
-    requireTLS: config.port !== 465,
-    auth: { user: config.user, pass: config.pass },
-  });
-
   try {
-    await transporter.sendMail({
-      from: `"Clarusto Website" <${config.user}>`,
-      to: config.to,
-      replyTo: `"${fullName.replace(/"/g, '')}" <${data.email}>`,
+    await sendGraphMail(config, {
+      to: process.env.CONTACT_TO_EMAIL?.trim() || PRIMARY_CONTACT_EMAIL,
+      replyTo: { name: fullName, address: data.email },
       subject: `Website inquiry: ${serviceName} — ${fullName}`,
-      text,
       html,
     });
   } catch (error) {
-    console.error('[contact] sendMail failed', error);
+    console.error('[contact] Graph sendMail failed', error);
     return NextResponse.json(
       { ok: false, message: 'We could not send your inquiry. Please email us directly.' },
       { status: 502 }
