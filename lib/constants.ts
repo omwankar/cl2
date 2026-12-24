@@ -6,24 +6,27 @@ export const PRIMARY_CONTACT_EMAIL = 'info@clarustologistics.com';
 export const PRIMARY_CONTACT_EMAIL_HREF = `mailto:${PRIMARY_CONTACT_EMAIL}`;
 
 export const UK_OFFICE_ADDRESS = {
-  streetAddress: 'Suite 9, Level 2, Strathmore House, Cornwall Street',
-  addressLocality: 'East Kilbride',
-  addressRegion: 'Scotland',
-  postalCode: 'G74 1LF',
+  streetAddress: 'Unit 6, Trade City, 21 Montrose Road',
+  addressLocality: 'Chelmsford',
+  addressRegion: 'Essex',
+  postalCode: 'CM2 6TE',
   addressCountry: 'GB' as const,
 };
 
 export const UK_OFFICE_ADDRESS_LINE =
-  'Suite 9, Level 2, Strathmore House, Cornwall Street, East Kilbride, Scotland, G74 1LF';
+  'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex, England, CM2 6TE';
 
 export const UK_OFFICE_ADDRESS_DISPLAY =
-  'Suite 9, Level 2, Strathmore House, Cornwall Street, East Kilbride, G74 1LF, United Kingdom';
+  'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex, CM2 6TE, United Kingdom';
 
 export const UK_OFFICE_ADDRESS_SHORT =
-  'Suite 9, Level 2, Strathmore House, Cornwall Street, East Kilbride, Scotland';
+  'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex';
 
-export const UK_OFFICE_LAT = 55.7644;
-export const UK_OFFICE_LNG = -4.177;
+export const UK_OFFICE_LAT = 51.7127;
+export const UK_OFFICE_LNG = 0.4683;
+
+export const INDIA_OFFICE_ADDRESS_LINE =
+  '39/2475-B1, Suite N160, LR Towers, SJRRA 104, S Janatha Road, Palarivattom, Kochi, Kerala 682025';
 
 /** Clarusto Group parent entity — used in schema + footer across group sites. */
 export const CLARUSTO_GROUP = {
@@ -176,7 +179,7 @@ export const OFFICES: Office[] = [
   {
     id: 'uk',
     flag: '🇬🇧',
-    city: 'East Kilbride',
+    city: 'Chelmsford',
     country: 'United Kingdom',
   },
   {
@@ -194,7 +197,7 @@ export const OFFICES: Office[] = [
   {
     id: 'india',
     flag: '🇮🇳',
-    city: 'Kerala',
+    city: 'Kochi',
     country: 'India',
   },
   {

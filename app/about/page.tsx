@@ -221,10 +221,10 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { region: 'Headquarters', city: 'Dammam, Saudi Arabia', detail: 'Alshifa Office #02, Building 8179, Dammam' },
-              { region: 'United Kingdom', city: 'East Kilbride, Scotland', detail: 'Suite 9, Level 2, Strathmore House, Cornwall Street, East Kilbride, G74 1LF' },
+              { region: 'United Kingdom', city: 'Chelmsford, England', detail: 'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex, CM2 6TE' },
               { region: 'Dubai', city: 'Dubai, UAE', detail: 'Clarusto Logistics, P.O. Box 232939, Dubai' },
               { region: 'Germany', city: 'Magdeburg, Germany', detail: 'Regus - Hasselbachplatz, Breiter Weg 232A, 39104' },
-              { region: 'India', city: 'Kerala, India', detail: 'MMC/644E5, 1st Floor, Imperial Plaza, Velloorkunnam, Muvattupuzha' },
+              { region: 'India', city: 'Kochi, Kerala, India', detail: '39/2475-B1, Suite N160, LR Towers, SJRRA 104, S Janatha Road, Palarivattom, Kochi, Kerala 682025' },
               { region: 'Bahrain', city: 'Bahrain', detail: 'Regional operations hub serving the Gulf' },
             ].map((office) => (
               <Reveal key={office.region} className="bg-white rounded-xl p-6 border-t-2 border-amber-400 shadow-sm">
