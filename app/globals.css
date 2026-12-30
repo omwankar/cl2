@@ -686,3 +686,41 @@
   font-family: inherit;
   font-weight: 700;
 }
+
+/* Homepage hero carousel: both slides share one grid cell to keep the height stable. */
+.hero-slide {
+  grid-area: 1 / 1;
+  align-self: center;
+  min-width: 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(-48px);
+  transition: opacity 0.45s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.6s;
+}
+
+.hero-slide + .hero-slide {
+  transform: translateX(48px);
+}
+
+.hero-slide[data-active='true'] {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition: opacity 0.6s ease 0.15s, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s, visibility 0s;
+}
+
+.hero-slide[data-active='false'] .animate-slide-up {
+  animation: none;
+}
+
+.hero-slide[data-active='true'] .animate-slide-up {
+  animation-fill-mode: both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide,
+  .hero-slide + .hero-slide,
+  .hero-slide[data-active='true'] {
+    transform: none;
+  }
+}

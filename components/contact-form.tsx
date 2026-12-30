@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -56,6 +56,27 @@ export function ContactForm() {
     },
   });
 
+  const rootRef = useRef<HTMLDivElement>(null);
+
+  // Prefill from the homepage sourcing slide.
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (!params.has('sourcing')) return;
+    const product = params.get('product')?.trim().slice(0, 100) ?? '';
+    const city = params.get('city')?.trim().slice(0, 100) ?? '';
+    const lines = [
+      product && `Product: ${product}`,
+      city && `Deliver to: ${city}`,
+    ].filter(Boolean);
+    if (lines.length && !form.getValues('message')) {
+      form.setValue('message', `Sourcing request\n${lines.join('\n')}`);
+    }
+    const target = rootRef.current?.parentElement ?? rootRef.current;
+    if (target) {
+      window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - 96 });
+    }
+  }, [form]);
+
   async function onSubmit(values: ContactFormValues) {
     setIsSubmitting(true);
     setSubmitStatus('idle');
@@ -89,7 +110,7 @@ export function ContactForm() {
   }
 
   return (
-    <div className="w-full max-w-2xl">
+    <div ref={rootRef} className="w-full max-w-2xl">
       {submitStatus === 'success' && (
         <div className="mb-6 p-4 bg-green-50 border border-green-200 rounded-lg">
           <p className="text-green-800 font-medium">
