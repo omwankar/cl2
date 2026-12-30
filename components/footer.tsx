@@ -225,7 +225,7 @@ export function Footer() {
             A Clarusto Group Company
           </p>
           <p>
-            &copy; 2025 Clarusto Logistics. All rights reserved. |{' '}
+            &copy; 2027 Clarusto Logistics. All rights reserved. |{' '}
             <Link href="/privacy-policy" className="hover:text-amber-500 transition-colors">
               Privacy Policy
             </Link>{' '}

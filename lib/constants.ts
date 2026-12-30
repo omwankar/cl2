@@ -3,7 +3,7 @@ import { Service, Office, Differentiator, ProcessStep, TimelineEvent, Industry }
 export const PRIMARY_CONTACT_PHONE_DISPLAY = '+44 (0) 3300946908';
 export const PRIMARY_CONTACT_PHONE_HREF = 'tel:+443300946908';
 /** International format, digits only (no +, spaces or leading 0). */
-export const WHATSAPP_NUMBER = '443300946908';
+export const WHATSAPP_NUMBER = '447741677492';
 export const WHATSAPP_HREF = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   'Hello Clarusto Logistics, I would like to enquire about your services.'
 )}`;

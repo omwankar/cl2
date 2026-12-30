@@ -76,7 +76,7 @@ export function ServiceDetailFooter() {
           </div>
         </div>
         <p className="mt-12 border-t border-white/10 pt-8 text-center text-xs text-[#a0a0a0]">
-          © {new Date().getFullYear()} Clarusto Logistics. All rights reserved.
+          © 2027 Clarusto Logistics. All rights reserved.
         </p>
       </div>
     </footer>
