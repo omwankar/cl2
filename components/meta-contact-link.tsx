@@ -6,7 +6,7 @@ import { trackMetaContact } from '@/lib/meta-pixel';
 type MetaContactLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   children: ReactNode;
   /** Optional content_name for Events Manager detail */
-  contactMethod?: 'phone' | 'email' | 'other';
+  contactMethod?: 'phone' | 'email' | 'whatsapp' | 'other';
 };
 
 /**

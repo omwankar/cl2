@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Mail, MapPin } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import {
   FaLinkedinIn,
   FaFacebookF,
@@ -13,8 +13,8 @@ import {
   INDUSTRY_MEMBERSHIPS,
   PRIMARY_CONTACT_EMAIL,
   PRIMARY_CONTACT_EMAIL_HREF,
-  UK_OFFICE_ADDRESS_DISPLAY,
 } from '@/lib/constants';
+import { FooterNetworkCard } from '@/components/footer-network-card';
 import { MetaContactLink } from '@/components/meta-contact-link';
 
 export function Footer() {
@@ -168,11 +168,8 @@ export function Footer() {
                   {PRIMARY_CONTACT_EMAIL}
                 </MetaContactLink>
               </li>
-              <li className="flex items-start gap-2">
-                <MapPin className="w-4 h-4 mt-1 flex-shrink-0" />
-                <span>{UK_OFFICE_ADDRESS_DISPLAY}</span>
-              </li>
             </ul>
+            <FooterNetworkCard />
           </div>
         </div>
 

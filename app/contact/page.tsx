@@ -3,7 +3,7 @@ import { Footer } from '@/components/footer';
 import { HeroSection } from '@/components/hero-section';
 import { ContactForm } from '@/components/contact-form';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Phone, Mail, Clock } from 'lucide-react';
+import { Phone, Mail, Clock, MapPin } from 'lucide-react';
 import {
   PRIMARY_CONTACT_EMAIL,
   PRIMARY_CONTACT_EMAIL_HREF,
@@ -14,6 +14,9 @@ import {
   UK_OFFICE_ADDRESS_DISPLAY,
   UK_OFFICE_LAT,
   UK_OFFICE_LNG,
+  ENGLAND_OFFICE_ADDRESS_LINE,
+  ENGLAND_OFFICE_LAT,
+  ENGLAND_OFFICE_LNG,
 } from '@/lib/constants';
 import { OfficeLocationsSection } from '@/components/office-locations-section';
 import { MetaContactLink } from '@/components/meta-contact-link';
@@ -39,8 +42,8 @@ export default function ContactPage() {
     {
       id: 2,
       flag: '��🇧',
-      city: 'United Kingdom',
-      country: 'Chelmsford',
+      city: 'Scotland, UK',
+      country: 'East Kilbride, Glasgow',
       address: UK_OFFICE_ADDRESS_LINE,
       phone: PRIMARY_CONTACT_PHONE_DISPLAY,
       email: PRIMARY_CONTACT_EMAIL,
@@ -49,6 +52,18 @@ export default function ContactPage() {
       teamSize: 25,
       lat: UK_OFFICE_LAT,
       lng: UK_OFFICE_LNG,
+    },
+    {
+      id: 8,
+      flag: '🇬🇧',
+      city: 'England, UK',
+      country: 'Chelmsford',
+      address: ENGLAND_OFFICE_ADDRESS_LINE,
+      phone: PRIMARY_CONTACT_PHONE_DISPLAY,
+      email: PRIMARY_CONTACT_EMAIL,
+      hours: '24/7 Support',
+      lat: ENGLAND_OFFICE_LAT,
+      lng: ENGLAND_OFFICE_LNG,
     },
     {
       id: 3,
@@ -177,6 +192,13 @@ export default function ContactPage() {
                       >
                         {PRIMARY_CONTACT_EMAIL}
                       </MetaContactLink>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <MapPin className="w-5 h-5 text-amber-500 mt-1 flex-shrink-0" />
+                    <div>
+                      <p className="font-semibold text-foreground">Address</p>
+                      <p className="text-muted-foreground text-sm">{UK_OFFICE_ADDRESS_DISPLAY}</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-3">

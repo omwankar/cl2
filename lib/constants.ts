@@ -2,28 +2,36 @@ import { Service, Office, Differentiator, ProcessStep, TimelineEvent, Industry }
 
 export const PRIMARY_CONTACT_PHONE_DISPLAY = '+44 (0) 3300946908';
 export const PRIMARY_CONTACT_PHONE_HREF = 'tel:+443300946908';
+/** International format, digits only (no +, spaces or leading 0). */
+export const WHATSAPP_NUMBER = '443300946908';
+export const WHATSAPP_HREF = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+  'Hello Clarusto Logistics, I would like to enquire about your services.'
+)}`;
 export const PRIMARY_CONTACT_EMAIL = 'info@clarustologistics.com';
 export const PRIMARY_CONTACT_EMAIL_HREF = `mailto:${PRIMARY_CONTACT_EMAIL}`;
 
 export const UK_OFFICE_ADDRESS = {
-  streetAddress: 'Unit 6, Trade City, 21 Montrose Road',
-  addressLocality: 'Chelmsford',
-  addressRegion: 'Essex',
-  postalCode: 'CM2 6TE',
+  streetAddress: 'Ste 9, Level 2, Strathmore House, Cornwall St, East Kilbride',
+  addressLocality: 'Glasgow',
+  addressRegion: 'Scotland',
+  postalCode: 'G74 1LF',
   addressCountry: 'GB' as const,
 };
 
 export const UK_OFFICE_ADDRESS_LINE =
+  'Ste 9, Level 2, Strathmore House, Cornwall St, East Kilbride, Glasgow G74 1LF, United Kingdom';
+
+export const UK_OFFICE_ADDRESS_DISPLAY = UK_OFFICE_ADDRESS_LINE;
+
+export const UK_OFFICE_ADDRESS_SHORT = UK_OFFICE_ADDRESS_LINE;
+
+export const UK_OFFICE_LAT = 55.7614;
+export const UK_OFFICE_LNG = -4.1773;
+
+export const ENGLAND_OFFICE_ADDRESS_LINE =
   'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex, England, CM2 6TE';
-
-export const UK_OFFICE_ADDRESS_DISPLAY =
-  'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex, CM2 6TE, United Kingdom';
-
-export const UK_OFFICE_ADDRESS_SHORT =
-  'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex';
-
-export const UK_OFFICE_LAT = 51.7127;
-export const UK_OFFICE_LNG = 0.4683;
+export const ENGLAND_OFFICE_LAT = 51.7423;
+export const ENGLAND_OFFICE_LNG = 0.5048;
 
 export const INDIA_OFFICE_ADDRESS_LINE =
   '39/2475-B1, Suite N160, LR Towers, SJRRA 104, S Janatha Road, Palarivattom, Kochi, Kerala 682025';
@@ -179,7 +187,7 @@ export const OFFICES: Office[] = [
   {
     id: 'uk',
     flag: '🇬🇧',
-    city: 'Chelmsford',
+    city: 'East Kilbride',
     country: 'United Kingdom',
   },
   {

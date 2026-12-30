@@ -5,7 +5,7 @@ import { Footer } from '@/components/footer';
 import { HeroSection } from '@/components/hero-section';
 import { HistoryTimeline } from '@/components/history-timeline';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { TIMELINE_EVENTS, MISSION, VISION } from '@/lib/constants';
+import { TIMELINE_EVENTS, MISSION, VISION, UK_OFFICE_ADDRESS_LINE } from '@/lib/constants';
 import { Award, Users, Globe, Leaf } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/use-scroll-animation';
 import { ReactNode } from 'react';
@@ -221,7 +221,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               { region: 'Headquarters', city: 'Dammam, Saudi Arabia', detail: 'Alshifa Office #02, Building 8179, Dammam' },
-              { region: 'United Kingdom', city: 'Chelmsford, England', detail: 'Unit 6, Trade City, 21 Montrose Road, Chelmsford, Essex, CM2 6TE' },
+              { region: 'United Kingdom', city: 'East Kilbride, Glasgow', detail: UK_OFFICE_ADDRESS_LINE },
               { region: 'Dubai', city: 'Dubai, UAE', detail: 'Clarusto Logistics, P.O. Box 232939, Dubai' },
               { region: 'Germany', city: 'Magdeburg, Germany', detail: 'Regus - Hasselbachplatz, Breiter Weg 232A, 39104' },
               { region: 'India', city: 'Kochi, Kerala, India', detail: '39/2475-B1, Suite N160, LR Towers, SJRRA 104, S Janatha Road, Palarivattom, Kochi, Kerala 682025' },

@@ -81,7 +81,7 @@ export function EnhancedHero() {
           </div>
 
           <div className="flex items-center gap-2 mt-8 animate-slide-up delay-400 text-white/70">
-            <MapPin className="w-4 h-4 text-amber-500" />
+            <MapPin className="w-4 h-4 shrink-0 text-amber-500" />
             <span className="text-sm">{UK_OFFICE_ADDRESS_SHORT}</span>
           </div>
         </div>
